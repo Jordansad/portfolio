@@ -1529,12 +1529,18 @@ body.light-mode .nav-links{background:rgba(240,244,255,.97)}
             <div class="proj-row__title">SHOOT FRUITÉ — SITE VITRINE 3D</div>
             <div class="proj-row__type">3d web · webgl</div>
           </div>
-          <div class="proj-row__desc" data-i18n="proj.shoot.desc">Site vitrine 3D piloté au défilement pour une marque béninoise de jus de fruits : canette réaliste en WebGL (ouverture, versement dans un verre, transformation entre 8 parfums), récit publicitaire « sans sucre ajouté », étiquette de composition interactive, commande WhatsApp par parfum. Optimisé pour Android d'entrée de gamme (préchauffage des shaders, version de secours sans WebGL). En cours de validation client.</div>
+          <div class="proj-row__desc" data-i18n="proj.shoot.desc">Site vitrine 3D piloté au défilement pour une marque béninoise de jus de fruits : univers de marque aux couleurs du logo, canette réaliste en WebGL (ouverture, versement dans un verre, transformation entre 8 parfums), récit publicitaire « sans sucre ajouté », étiquette de composition interactive, commande WhatsApp par parfum. Optimisé pour Android d'entrée de gamme (préchauffage des shaders, version de secours sans WebGL). Aperçu en ligne, en attente de validation client.</div>
           <div class="proj-row__tags">
             <span class="stag stag-a">Three.js</span>
             <span class="stag stag-c">GSAP ScrollTrigger</span>
             <span class="stag stag-g">Lenis</span>
             <span class="stag stag-p">Vite</span>
+          </div>
+          <div class="proj-row__links">
+            <a href="https://shoot-fruite.vercel.app" target="_blank" rel="noopener" class="proj-row__link">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Live
+            </a>
           </div>
         </div>
         <div class="proj-row__visual"></div>
@@ -2056,7 +2062,7 @@ const i18n={
     'proj.rituel.desc':'Application RPG de discipline personnelle (thème Solo Leveling) : quêtes quotidiennes, système de niveaux/rangs, suivi sport & nutrition, comptes multi-utilisateurs avec rôle admin, PWA installable. Backend Node.js/Express + PostgreSQL (Neon).',
     'proj.moneco.desc':'PWA de gestion budgétaire personnelle : solde, patrimoine, épargne, budgets mensuels par catégorie, fonctionnelle 100% hors-ligne. Comptes par pseudo, données stockées uniquement en local (aucun serveur).',
     'proj.soneb.desc':'Calcul et répartition automatique des factures d\'eau (SONEB) et d\'électricité (SBEE) entre les chambres d\'une maison à plusieurs locataires, à partir du compteur général et des décompteurs individuels.',
-    'proj.shoot.desc':'Site vitrine 3D piloté au défilement pour une marque béninoise de jus de fruits : canette réaliste en WebGL (ouverture, versement dans un verre, transformation entre 8 parfums), récit publicitaire « sans sucre ajouté », étiquette de composition interactive, commande WhatsApp par parfum. Optimisé pour Android d\'entrée de gamme (préchauffage des shaders, version de secours sans WebGL). En cours de validation client.',
+    'proj.shoot.desc':'Site vitrine 3D piloté au défilement pour une marque béninoise de jus de fruits : univers de marque aux couleurs du logo, canette réaliste en WebGL (ouverture, versement dans un verre, transformation entre 8 parfums), récit publicitaire « sans sucre ajouté », étiquette de composition interactive, commande WhatsApp par parfum. Optimisé pour Android d\'entrée de gamme (préchauffage des shaders, version de secours sans WebGL). Aperçu en ligne, en attente de validation client.',
     'langues.tag':'languages.conf','langues.title':'Langues',
     'lang.fr.lvl':'Courant — Langue maternelle','lang.en.lvl':'Intermédiaire — Lecture technique IT',
     'contact.tag':'contact.init','contact.title':'Me contacter',
@@ -2092,7 +2098,7 @@ const i18n={
     'proj.rituel.desc':'Solo Leveling-style personal discipline RPG: daily quests, level/rank system, workout & nutrition tracking, multi-user accounts with an admin role, installable PWA. Node.js/Express backend with PostgreSQL (Neon).',
     'proj.moneco.desc':'Personal budgeting PWA: balance, net worth, savings, monthly category budgets, fully functional offline. Accounts by username, data stored locally only (no server).',
     'proj.soneb.desc':'Automatic calculation and splitting of water (SONEB) and electricity (SBEE) bills between rooms in a shared house, based on the main meter and individual sub-meters.',
-    'proj.shoot.desc':'Scroll-driven 3D showcase website for a Beninese fruit-juice brand: realistic WebGL can (opening, pouring into a glass, morphing across 8 flavours), \"no added sugar\" advertising story, interactive nutrition-label section, per-flavour WhatsApp ordering. Optimised for entry-level Android (shader pre-warming, no-WebGL fallback). Awaiting client sign-off.',
+    'proj.shoot.desc':'Scroll-driven 3D showcase website for a Beninese fruit-juice brand: brand-coloured studio set, realistic WebGL can (opening, pouring into a glass, morphing across 8 flavours), \"no added sugar\" advertising story, interactive nutrition-label section, per-flavour WhatsApp ordering. Optimised for entry-level Android (shader pre-warming, no-WebGL fallback). Live preview, awaiting client sign-off.',
     'langues.tag':'languages.conf','langues.title':'Languages',
     'lang.fr.lvl':'Fluent — Native language','lang.en.lvl':'Intermediate — Technical IT reading',
     'contact.tag':'contact.init','contact.title':'Contact me',
@@ -2128,7 +2134,7 @@ const i18n={
     'proj.rituel.desc':'Solo-Leveling-artige RPG-App für persönliche Disziplin: tägliche Quests, Level-/Rang-System, Sport- und Ernährungstracking, Mehrbenutzerkonten mit Admin-Rolle, installierbare PWA. Node.js/Express-Backend mit PostgreSQL (Neon).',
     'proj.moneco.desc':'PWA für persönliche Budgetverwaltung: Kontostand, Vermögen, Ersparnisse, monatliche Kategorie-Budgets, vollständig offline funktionsfähig. Konten per Benutzername, Daten werden ausschließlich lokal gespeichert (kein Server).',
     'proj.soneb.desc':'Automatische Berechnung und Aufteilung der Wasser- (SONEB) und Stromrechnungen (SBEE) zwischen den Zimmern eines Mehrparteienhauses, basierend auf dem Hauptzähler und den einzelnen Unterzählern.',
-    'proj.shoot.desc':'Scrollgesteuerte 3D-Showcase-Website für eine beninische Fruchtsaftmarke: realistische WebGL-Dose (Öffnen, Eingießen ins Glas, Wechsel zwischen 8 Sorten), Werbestory „ohne Zuckerzusatz“, interaktives Nährwertetikett, Bestellung per WhatsApp je Sorte. Optimiert für Einsteiger-Android-Geräte (Shader-Vorkompilierung, Fallback ohne WebGL). Kundenabnahme ausstehend.',
+    'proj.shoot.desc':'Scrollgesteuerte 3D-Showcase-Website für eine beninische Fruchtsaftmarke: Studio-Set in den Markenfarben, realistische WebGL-Dose (Öffnen, Eingießen ins Glas, Wechsel zwischen 8 Sorten), Werbestory „ohne Zuckerzusatz“, interaktives Nährwertetikett, Bestellung per WhatsApp je Sorte. Optimiert für Einsteiger-Android-Geräte (Shader-Vorkompilierung, Fallback ohne WebGL). Live-Vorschau, Kundenabnahme ausstehend.',
     'langues.tag':'languages.conf','langues.title':'Sprachen',
     'lang.fr.lvl':'Fließend — Muttersprache','lang.en.lvl':'Mittelstufe — Technische IT-Lektüre',
     'contact.tag':'contact.init','contact.title':'Kontakt',
