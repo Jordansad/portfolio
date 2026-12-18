@@ -999,7 +999,7 @@ body.light-mode .nav-links{background:rgba(240,244,255,.97)}
         </div>
         <div class="stat-sep"></div>
         <div class="stat-item">
-          <div class="stat-num" data-count="12">0</div>
+          <div class="stat-num" data-count="13">0</div>
           <div class="stat-lbl" data-i18n="hero.stat2">Projets<br>réalisés</div>
         </div>
         <div class="stat-sep"></div>
@@ -1545,6 +1545,24 @@ body.light-mode .nav-links{background:rgba(240,244,255,.97)}
         </div>
         <div class="proj-row__visual"></div>
       </div>
+
+      <div class="proj-row fade" style="--row-accent:#39ff14">
+        <div class="proj-row__index">13</div>
+        <div class="proj-row__body">
+          <div class="proj-row__top">
+            <div class="proj-row__title">BOTTRADING — ROBOT SMC + APP MOBILE</div>
+            <div class="proj-row__type">algo trading · mql5 · pwa</div>
+          </div>
+          <div class="proj-row__desc" data-i18n="proj.bot.desc">Robot de trading algorithmique Smart Money Concepts (structure de marché, Order Blocks, balayages de liquidité, confluence d'au moins 2 confirmations) porté en Expert Advisor MQL5 pour MetaTrader 5, backtesté sur un an de données réelles. Piloté par une app mobile (PWA) : signaux avec l'analyse tracée sur le graphique, mode automatique ou validation manuelle depuis le téléphone, pause, résultats et courbe du capital, alertes push. Testé de bout en bout avec un simulateur du robot ; en démo uniquement.</div>
+          <div class="proj-row__tags">
+            <span class="stag stag-a">MQL5</span>
+            <span class="stag stag-c">Next.js</span>
+            <span class="stag stag-g">PostgreSQL</span>
+            <span class="stag stag-p">Web Push</span>
+          </div>
+        </div>
+        <div class="proj-row__visual"></div>
+      </div>
     </div>
   </div>
 </section>
@@ -2063,6 +2081,7 @@ const i18n={
     'proj.moneco.desc':'PWA de gestion budgétaire personnelle : solde, patrimoine, épargne, budgets mensuels par catégorie, fonctionnelle 100% hors-ligne. Comptes par pseudo, données stockées uniquement en local (aucun serveur).',
     'proj.soneb.desc':'Calcul et répartition automatique des factures d\'eau (SONEB) et d\'électricité (SBEE) entre les chambres d\'une maison à plusieurs locataires, à partir du compteur général et des décompteurs individuels.',
     'proj.shoot.desc':'Site vitrine 3D piloté au défilement pour une marque béninoise de jus de fruits : univers de marque aux couleurs du logo, canette réaliste en WebGL (ouverture, versement dans un verre, transformation entre 8 parfums), récit publicitaire « sans sucre ajouté », étiquette de composition interactive, commande WhatsApp par parfum. Optimisé pour Android d\'entrée de gamme (préchauffage des shaders, version de secours sans WebGL). Aperçu en ligne, en attente de validation client.',
+    'proj.bot.desc':'Robot de trading algorithmique Smart Money Concepts (structure de marché, Order Blocks, balayages de liquidité, confluence d\'au moins 2 confirmations) porté en Expert Advisor MQL5 pour MetaTrader 5, backtesté sur un an de données réelles. Piloté par une app mobile (PWA) : signaux avec l\'analyse tracée sur le graphique, mode automatique ou validation manuelle depuis le téléphone, pause, résultats et courbe du capital, alertes push. Testé de bout en bout avec un simulateur du robot ; en démo uniquement.',
     'langues.tag':'languages.conf','langues.title':'Langues',
     'lang.fr.lvl':'Courant — Langue maternelle','lang.en.lvl':'Intermédiaire — Lecture technique IT',
     'contact.tag':'contact.init','contact.title':'Me contacter',
@@ -2099,6 +2118,7 @@ const i18n={
     'proj.moneco.desc':'Personal budgeting PWA: balance, net worth, savings, monthly category budgets, fully functional offline. Accounts by username, data stored locally only (no server).',
     'proj.soneb.desc':'Automatic calculation and splitting of water (SONEB) and electricity (SBEE) bills between rooms in a shared house, based on the main meter and individual sub-meters.',
     'proj.shoot.desc':'Scroll-driven 3D showcase website for a Beninese fruit-juice brand: brand-coloured studio set, realistic WebGL can (opening, pouring into a glass, morphing across 8 flavours), \"no added sugar\" advertising story, interactive nutrition-label section, per-flavour WhatsApp ordering. Optimised for entry-level Android (shader pre-warming, no-WebGL fallback). Live preview, awaiting client sign-off.',
+    'proj.bot.desc':'Smart Money Concepts algorithmic trading bot (market structure, order blocks, liquidity sweeps, confluence of at least 2 confirmations) ported to an MQL5 Expert Advisor for MetaTrader 5, backtested on a year of real data. Driven by a mobile app (PWA): signals with the analysis drawn on the chart, automatic mode or manual approval from the phone, pause, results and equity curve, push alerts. Tested end to end with a robot simulator; demo accounts only.',
     'langues.tag':'languages.conf','langues.title':'Languages',
     'lang.fr.lvl':'Fluent — Native language','lang.en.lvl':'Intermediate — Technical IT reading',
     'contact.tag':'contact.init','contact.title':'Contact me',
@@ -2135,6 +2155,7 @@ const i18n={
     'proj.moneco.desc':'PWA für persönliche Budgetverwaltung: Kontostand, Vermögen, Ersparnisse, monatliche Kategorie-Budgets, vollständig offline funktionsfähig. Konten per Benutzername, Daten werden ausschließlich lokal gespeichert (kein Server).',
     'proj.soneb.desc':'Automatische Berechnung und Aufteilung der Wasser- (SONEB) und Stromrechnungen (SBEE) zwischen den Zimmern eines Mehrparteienhauses, basierend auf dem Hauptzähler und den einzelnen Unterzählern.',
     'proj.shoot.desc':'Scrollgesteuerte 3D-Showcase-Website für eine beninische Fruchtsaftmarke: Studio-Set in den Markenfarben, realistische WebGL-Dose (Öffnen, Eingießen ins Glas, Wechsel zwischen 8 Sorten), Werbestory „ohne Zuckerzusatz“, interaktives Nährwertetikett, Bestellung per WhatsApp je Sorte. Optimiert für Einsteiger-Android-Geräte (Shader-Vorkompilierung, Fallback ohne WebGL). Live-Vorschau, Kundenabnahme ausstehend.',
+    'proj.bot.desc':'Algorithmischer Trading-Bot nach Smart Money Concepts (Marktstruktur, Order Blocks, Liquidity Sweeps, Konfluenz von mindestens 2 Bestätigungen), portiert als MQL5-Expert-Advisor für MetaTrader 5 und auf einem Jahr echter Daten backgetestet. Gesteuert über eine mobile App (PWA): Signale mit eingezeichneter Analyse im Chart, Automatik oder manuelle Freigabe vom Handy, Pause, Ergebnisse und Kapitalkurve, Push-Benachrichtigungen. End-to-End mit einem Bot-Simulator getestet; nur auf Demokonten.',
     'langues.tag':'languages.conf','langues.title':'Sprachen',
     'lang.fr.lvl':'Fließend — Muttersprache','lang.en.lvl':'Mittelstufe — Technische IT-Lektüre',
     'contact.tag':'contact.init','contact.title':'Kontakt',
